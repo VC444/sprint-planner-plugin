@@ -15,13 +15,16 @@ Given a ticket ID, it works through a fixed set of phases:
 
 ## Installation
 
-Add this directory as a plugin via your plugin marketplace, or point Claude Code at the local path. The manifest lives in `.claude-plugin/plugin.json` and the command in `commands/sprint-plan.md`.
+This repo doubles as a Claude Code plugin marketplace. From inside Claude Code:
 
-The Atlassian MCP must be configured so tickets can be fetched. If you haven't already:
-
-```bash
-claude mcp add --transport sse atlassian https://mcp.atlassian.com/v1/sse
 ```
+/plugin marketplace add VC444/sprint-planner-plugin
+/plugin install sprint-planner@sprint-planner
+```
+
+Pull future updates with `/plugin marketplace update sprint-planner`.
+
+The plugin bundles the Atlassian MCP server. The first time a ticket is fetched you'll be prompted to authenticate with Atlassian via OAuth in the browser.
 
 ## Usage
 

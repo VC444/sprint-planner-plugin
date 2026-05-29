@@ -1,0 +1,21 @@
+{
+  "name": "sprint-planner",
+  "owner": {
+    "name": "Vignesh Chandrasekaran",
+    "email": "vignesh.ch72@gmail.com"
+  },
+  "description": "Pre-sprint ticket analysis tooling for Claude Code.",
+  "plugins": [
+    {
+      "name": "sprint-planner",
+      "source": "./",
+      "description": "Analyze a Jira ticket against the current repo to surface ambiguities and technical risks before sprint planning.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Vignesh Chandrasekaran",
+        "email": "vignesh.ch72@gmail.com"
+      },
+      "keywords": ["jira", "sprint", "planning", "code-review", "risk-analysis"]
+    }
+  ]
+}
