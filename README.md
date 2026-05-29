@@ -18,11 +18,11 @@ Given a ticket ID, it works through a fixed set of phases:
 This repo doubles as a Claude Code plugin marketplace. From inside Claude Code:
 
 ```
-/plugin marketplace add VC444/sprint-planner-plugin
-/plugin install sprint-planner@sprint-planner
+/plugin marketplace add VC444/sprint-planner-plugins
+/plugin install sprint-planner@sprint-planner-plugins
 ```
 
-Pull future updates with `/plugin marketplace update sprint-planner`.
+Pull future updates with `/plugin marketplace update sprint-planner-plugins`.
 
 The plugin bundles the Atlassian MCP server. The first time a ticket is fetched you'll be prompted to authenticate with Atlassian via OAuth in the browser.
 
