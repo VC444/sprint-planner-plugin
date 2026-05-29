@@ -1,6 +1,6 @@
 # sprint-planner
 
-A Claude Code plugin that analyzes a Jira ticket against the current repository and surfaces ambiguities and technical risks **before** sprint planning — the issues you'd otherwise hit mid-sprint.
+A Claude Code plugin that analyzes a Jira ticket against the current repository and surfaces ambiguities and technical risks before sprint planning. These are the issues you'd otherwise hit mid-sprint.
 
 ## What it does
 
@@ -13,19 +13,18 @@ Given a ticket ID, it works through a fixed set of phases:
 5. **Recent context check** — `git log` on affected files to flag conflict zones with in-flight work.
 6. **Output** — a single scannable Markdown report.
 
-It is strictly read-only: it never posts to Jira and never estimates story points.
+## Installation
 
-## Requirements
+Add this directory as a plugin via your plugin marketplace, or point Claude Code at the local path. The manifest lives in `.claude-plugin/plugin.json` and the command in `commands/sprint-plan.md`.
 
-- The **Atlassian MCP server** must be configured so the ticket can be fetched.
-- Run it from inside the **repository** the ticket touches (it analyzes the current working directory's code and git history).
+The Atlassian MCP must be configured so tickets can be fetched. If you haven't already:
+
+```bash
+claude mcp add --transport sse atlassian https://mcp.atlassian.com/v1/sse
+```
 
 ## Usage
 
 ```
 /sprint-plan PROJ-1234
 ```
-
-## Install
-
-Add this directory as a plugin via your plugin marketplace, or point Claude Code at the local path. The manifest lives in `.claude-plugin/plugin.json` and the command in `commands/sprint-plan.md`.
