@@ -2,6 +2,8 @@
 
 A Claude Code plugin that analyzes a Jira ticket against the current repository and surfaces ambiguities and technical risks before sprint planning. These are the issues you'd otherwise hit mid-sprint.
 
+https://github.com/user-attachments/assets/3b52e760-f3df-480e-b397-c48650f3a51b
+
 ## What it does
 
 Given a ticket ID, it works through a fixed set of phases:
@@ -31,3 +33,8 @@ The plugin bundles the Atlassian MCP server. The first time a ticket is fetched 
 ```
 /sprint-plan PROJ-1234
 ```
+
+
+
+
+
