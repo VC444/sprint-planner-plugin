@@ -31,10 +31,5 @@ The plugin bundles the Atlassian MCP server. The first time a ticket is fetched 
 ## Usage
 
 ```
-/sprint-plan PROJ-1234
+/sprint-planner:sprint-plan PROJ-1234
 ```
-
-
-
-
-
