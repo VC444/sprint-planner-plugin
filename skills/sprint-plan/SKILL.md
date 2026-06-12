@@ -1,4 +1,5 @@
 ---
+name: sprint-plan
 description: Analyze a Jira ticket against the current repo to surface ambiguities and technical risks before sprint planning.
 argument-hint: <TICKET-ID>
 ---
