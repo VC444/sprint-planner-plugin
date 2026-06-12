@@ -2,7 +2,7 @@
 
 A Claude Code plugin that analyzes a Jira ticket against the current repository and surfaces ambiguities and technical risks before sprint planning. These are the issues you'd otherwise hit mid-sprint.
 
-https://github.com/user-attachments/assets/3b52e760-f3df-480e-b397-c48650f3a51b
+https://github.com/user-attachments/assets/cc3b12d8-ea80-4ffa-b598-151caa782286
 
 ## What it does
 
