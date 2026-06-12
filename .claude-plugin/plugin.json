@@ -1,6 +1,6 @@
 {
   "name": "sprint-planner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Analyze a Jira ticket against the current repo to surface ambiguities and technical risks before sprint planning.",
   "author": {
     "name": "Vignesh Chandrasekaran",
